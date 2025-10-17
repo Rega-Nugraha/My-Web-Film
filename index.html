@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FilmBox - Movie Streaming</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    
+</head>
+<body class="w-full overflow-x-hidden">
+
+    <div class="flex">
+        <!-- Sidebar Navigation -->
+        <aside class="w-20 min-h-screen bg-black p-4 flex flex-col items-center justify-between fixed top-0 left-0 z-40">
+            <div>
+                <a href="#" class="text-red-600 font-bold text-xl mb-12 block">F</a>
+                <nav class="flex flex-col items-center space-y-8">
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="home"></i></a>
+                    <a href="#" class="text-white"><i data-lucide="clapperboard"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="tv"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="search"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="heart"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="download"></i></a>
+                </nav>
+            </div>
+            <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="log-out"></i></a>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="ml-20 w-full">
+            <!-- Header -->
+            <header class="w-full fixed top-0 left-20 z-30 bg-opacity-80 backdrop-blur-md" style="background-color: rgba(16, 16, 16, 0.5);">
+                <div class="max-w-screen-2xl mx-auto px-6 py-4 flex justify-between items-center">
+                    <div class="flex items-center space-x-8">
+                        <a href="#" class="text-2xl font-bold tracking-wider text-white">filmbox</a>
+                        <div class="hidden md:flex items-center space-x-6 text-sm font-medium text-gray-300">
+                            <a href="#" class="text-white">Movies</a>
+                            <a href="#" class="hover:text-white">Series</a>
+                            <a href="#" class="hover:text-white">TV Shows</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="relative hidden sm:block">
+                            <input type="text" placeholder="Search..." class="bg-transparent border border-gray-700 rounded-full py-1.5 px-4 w-48 focus:outline-none focus:ring-2 focus:ring-red-600 text-sm">
+                            <i data-lucide="search" class="w-4 h-4 absolute right-3 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                        </div>
+                        <a href="#" class="flex items-center space-x-2">
+                           <img src="https://placehold.co/32x32/ef4444/ffffff?text=M" alt="User" class="rounded-full w-8 h-8 border-2 border-gray-700">
+                           <span class="hidden md:block text-sm font-medium">Mark P.</span>
+                        </a>
+                    </div>
+                </div>
+            </header>
+
+            <main>
+                <!-- Hero Section -->
+                <section class="hero-bg min-h-screen flex items-center relative pt-16">
+                    <div class="red-blob"></div>
+                    <div class="max-w-screen-2xl mx-auto px-6 w-full flex justify-between items-center z-10">
+                        <div class="md:w-1/2 lg:w-2/5">
+                            <p class="text-red-600 font-semibold">FILM OF THE DAY</p>
+                            <h1 class="text-6xl md:text-8xl font-bold uppercase tracking-wide">The Batman</h1>
+                            <div class="flex items-center space-x-4 my-4">
+                                <span class="text-yellow-400 font-semibold">IMDB RATING</span>
+                                <div class="flex items-center space-x-1">
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-gray-600 fill-current"></i>
+                                </div>
+                                <span class="text-lg">4.5</span>
+                            </div>
+                            <p class="text-gray-300 my-4">
+                                When the Riddler, a sadistic serial killer, begins murdering key political figures in Gotham, Batman is forced to investigate the city's hidden corruption and question his family's involvement.
+                            </p>
+                            <div class="flex items-center space-x-4 mt-8">
+                                <a href="#" class="bg-red-600 text-white font-semibold py-3 px-8 rounded-full hover:bg-red-700 transition duration-300 flex items-center space-x-2">
+                                    <i data-lucide="play" class="fill-current"></i>
+                                    <span>Watch Now</span>
+                                </a>
+                                <button class="w-14 h-14 rounded-full border-2 border-white flex items-center justify-center text-white hover:bg-white hover:text-black transition duration-300">
+                                    <i data-lucide="play" class="w-8 h-8 fill-current"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="hidden lg:flex flex-col space-y-3">
+                            <img src="https://placehold.co/150x90/333/fff?text=Scene+1" class="rounded-lg opacity-50 hover:opacity-100 border-2 border-transparent hover:border-red-600 cursor-pointer transition">
+                            <img src="https://placehold.co/150x90/444/fff?text=Scene+2" class="rounded-lg opacity-50 hover:opacity-100 border-2 border-transparent hover:border-red-600 cursor-pointer transition">
+                            <img src="https://placehold.co/150x90/555/fff?text=Scene+3" class="rounded-lg opacity-100 border-2 border-red-600 cursor-pointer transition">
+                            <img src="https://placehold.co/150x90/666/fff?text=Scene+4" class="rounded-lg opacity-50 hover:opacity-100 border-2 border-transparent hover:border-red-600 cursor-pointer transition">
+                            <a href="#" class="bg-gray-800/50 rounded-lg text-center py-6 font-semibold hover:bg-gray-700/70 transition">90+ Photos</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Recommendations Section -->
+                <section class="py-16">
+                    <div class="max-w-screen-2xl mx-auto px-6">
+                        <h2 class="text-3xl font-bold mb-8">Recommendations</h2>
+                        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-6">
+                            <!-- Movie Card -->
+                            <div class="group">
+                                <div class="overflow-hidden rounded-lg relative">
+                                    <img src="https://placehold.co/300x450/111/fff?text=Black+Panther" alt="Movie" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                                        <button class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-black transition">
+                                             <i data-lucide="play" class="w-6 h-6 fill-current"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <h3 class="font-semibold mt-2 truncate">Black Panther</h3>
+                            </div>
+                             <!-- Movie Card -->
+                            <div class="group">
+                                <div class="overflow-hidden rounded-lg relative">
+                                    <img src="https://placehold.co/300x450/222/fff?text=Avatar" alt="Movie" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                                        <button class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-black transition">
+                                             <i data-lucide="play" class="w-6 h-6 fill-current"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <h3 class="font-semibold mt-2 truncate">Avatar: The Way of Water</h3>
+                            </div>
+                             <!-- Movie Card -->
+                            <div class="group">
+                                <div class="overflow-hidden rounded-lg relative">
+                                    <img src="https://placehold.co/300x450/333/fff?text=Puss+in+Boots" alt="Movie" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                                        <button class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-black transition">
+                                             <i data-lucide="play" class="w-6 h-6 fill-current"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <h3 class="font-semibold mt-2 truncate">Puss in Boots</h3>
+                            </div>
+                             <!-- Movie Card -->
+                            <div class="group">
+                                <div class="overflow-hidden rounded-lg relative">
+                                    <img src="https://placehold.co/300x450/444/fff?text=Doctor+Strange" alt="Movie" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                                        <button class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-black transition">
+                                             <i data-lucide="play" class="w-6 h-6 fill-current"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <h3 class="font-semibold mt-2 truncate">Doctor Strange</h3>
+                            </div>
+                             <!-- Movie Card -->
+                            <div class="group">
+                                <div class="overflow-hidden rounded-lg relative">
+                                    <img src="https://placehold.co/300x450/555/fff?text=Dune" alt="Movie" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                                        <button class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-black transition">
+                                             <i data-lucide="play" class="w-6 h-6 fill-current"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <h3 class="font-semibold mt-2 truncate">Dune</h3>
+                            </div>
+                            <div class="group">
+                                <div class="overflow-hidden rounded-lg relative">
+                                    <img src="https://placehold.co/300x450/666/fff?text=Me+Time" alt="Movie" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                                        <button class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-black transition">
+                                             <i data-lucide="play" class="w-6 h-6 fill-current"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <h3 class="font-semibold mt-2 truncate">Me Time</h3>
+                            </div>
+                        </div>
+                        <div class="flex justify-center items-center space-x-4 mt-8">
+                            <button class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center text-gray-400 hover:bg-gray-800"><i data-lucide="chevron-left"></i></button>
+                            <div class="flex items-center space-x-2">
+                                <span class="w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center">1</span>
+                                <span class="w-8 h-8 rounded-full text-gray-400 flex items-center justify-center">2</span>
+                                <span class="w-8 h-8 rounded-full text-gray-400 flex items-center justify-center">3</span>
+                                <span class="w-8 h-8 rounded-full text-gray-400 flex items-center justify-center">4</span>
+                            </div>
+                            <button class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center text-gray-400 hover:bg-gray-800"><i data-lucide="chevron-right"></i></button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Pricing Plan Section -->
+                <section class="py-16">
+                    <div class="max-w-screen-xl mx-auto px-6 text-center">
+                        <h2 class="text-3xl font-bold">Choose your plan</h2>
+                        <p class="text-gray-400 mt-2 max-w-2xl mx-auto">
+                            Watch all you want. Ad-free. Recommendations just for you. Change or cancel your plan anytime.
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12 text-left">
+                            <div class="plan-card rounded-lg p-8 transition-all duration-300">
+                                <h3 class="text-xl font-semibold">Gold Plan</h3>
+                                <p class="text-4xl font-bold mt-2">$9.99<span class="text-lg font-normal text-gray-400">/month</span></p>
+                                <ul class="space-y-4 mt-8 text-gray-300">
+                                    <li class="flex items-center space-x-2"><i data-lucide="check" class="text-red-600"></i><span>No Ads</span></li>
+                                    <li class="flex items-center space-x-2"><i data-lucide="check" class="text-red-600"></i><span>Team watching up to 10</span></li>
+                                    <li class="flex items-center space-x-2"><i data-lucide="check" class="text-red-600"></i><span>720p Resolution</span></li>
+                                    <li class="flex items-center space-x-2"><i data-lucide="check" class="text-red-600"></i><span>30 Downloading</span></li>
+                                </ul>
+                                <button class="w-full mt-8 py-3 rounded-lg border-2 border-red-600 text-red-600 font-semibold hover:bg-red-600 hover:text-white transition-colors">Choose Plan</button>
+                            </div>
+                            <div class="plan-card-highlight rounded-lg p-8 transition-all duration-300 relative">
+                                <span class="absolute top-0 -translate-y-1/2 left-1/2 -translate-x-1/2 bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full">RECOMMENDED</span>
+                                <h3 class="text-xl font-semibold">Platinum Plan</h3>
+                                <p class="text-4xl font-bold mt-2">$29.99<span class="text-lg font-normal text-gray-400">/year</span></p>
+                                <ul class="space-y-4 mt-8 text-gray-300">
+                                    <li class="flex items-center space-x-2"><i data-lucide="check" class="text-red-600"></i><span>Unlimited movies</span></li>
+                                    <li class="flex items-center space-x-2"><i data-lucide="check" class="text-red-600"></i><span>No Ads</span></li>
+                                    <li class="flex items-center space-x-2"><i data-lucide="check" class="text-red-600"></i><span>Team watching up to 25</span></li>
+                                    <li class="flex items-center space-x-2"><i data-lucide="check" class="text-red-600"></i><span>4K+HDR Resolution</span></li>
+                                </ul>
+                                <button class="w-full mt-8 py-3 rounded-lg bg-red-600 text-white font-semibold hover:bg-red-700 transition-colors">Choose Plan</button>
+                            </div>
+                            <div class="plan-card rounded-lg p-8 transition-all duration-300">
+                                <h3 class="text-xl font-semibold">Diamond Plan</h3>
+                                <p class="text-4xl font-bold mt-2">$19.99<span class="text-lg font-normal text-gray-400">/year</span></p>
+                                <ul class="space-y-4 mt-8 text-gray-300">
+                                    <li class="flex items-center space-x-2"><i data-lucide="check" class="text-red-600"></i><span>Unlimited movies</span></li>
+                                    <li class="flex items-center space-x-2"><i data-lucide="check" class="text-red-600"></i><span>Team watching up to 20</span></li>
+                                    <li class="flex items-center space-x-2"><i data-lucide="check" class="text-red-600"></i><span>1080p Resolution</span></li>
+                                    <li class="flex items-center space-x-2"><i data-lucide="check" class="text-red-600"></i><span>300 Downloading</span></li>
+                                </ul>
+                                <button class="w-full mt-8 py-3 rounded-lg border-2 border-red-600 text-red-600 font-semibold hover:bg-red-600 hover:text-white transition-colors">Choose Plan</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
+

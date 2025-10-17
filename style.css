@@ -1,0 +1,38 @@
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #101010;
+            color: #ffffff;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .hero-bg {
+            background-image: linear-gradient(to right, rgba(16, 16, 16, 1) 40%, rgba(16, 16, 16, 0.7) 60%, rgba(16, 16, 16, 0.1) 100%), url('https://placehold.co/1920x1080/000000/FFFFFF?text=The+Batman');
+            background-size: cover;
+            background-position: center top;
+        }
+        .red-blob {
+            position: absolute;
+            right: 0;
+            top: 0;
+            width: 50%;
+            height: 100%;
+            background: radial-gradient(circle at top right, rgba(220, 38, 38, 0.6) 0%, transparent 60%);
+            z-index: 1;
+        }
+        .plan-card {
+            background-color: #1a1a1a;
+            border: 1px solid #2a2a2a;
+        }
+        .plan-card-highlight {
+            background-color: #1a1a1a;
+            border: 1px solid #e50914;
+            transform: scale(1.05);
+        }
+        .flickity-page-dots .dot {
+            width: 8px;
+            height: 8px;
+            background: #4a4a4a;
+        }
+        .flickity-page-dots .dot.is-selected {
+            background: #e50914;
+        }
